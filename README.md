@@ -1,2 +1,2 @@
-# demo-application
-demo application
+# online-book-store
+online-book-store
