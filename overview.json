@@ -1,0 +1,408 @@
+{
+  "rootFolder": "c:\\Users\\rahul_shirsat\\Projects\\sasva\\online-book-store",
+  "analyzedAt": "2025-11-25T06:19:23.987Z",
+  "rootStructure": [
+    {
+      "name": ".gitattributes",
+      "type": "file",
+      "size": 40,
+      "lines": 3
+    },
+    {
+      "name": ".gitignore",
+      "type": "file",
+      "size": 428,
+      "lines": 34
+    },
+    {
+      "name": "best-practices.md",
+      "type": "file",
+      "size": 17964,
+      "lines": 674
+    },
+    {
+      "name": "BUG_FIXES_SUMMARY.md",
+      "type": "file",
+      "size": 10824,
+      "lines": 369
+    },
+    {
+      "name": "FINAL_BUG_FIXES_REPORT.md",
+      "type": "file",
+      "size": 10352,
+      "lines": 298
+    },
+    {
+      "name": "HELP.md",
+      "type": "file",
+      "size": 844,
+      "lines": 17
+    },
+    {
+      "name": "interview-questions.md",
+      "type": "file",
+      "size": 10386,
+      "lines": 438
+    },
+    {
+      "name": "mvnw",
+      "type": "file",
+      "size": 10665,
+      "lines": 260
+    },
+    {
+      "name": "mvnw.cmd",
+      "type": "file",
+      "size": 7061,
+      "lines": 150
+    },
+    {
+      "name": "overview.json",
+      "type": "file",
+      "size": 11859,
+      "lines": 408
+    },
+    {
+      "name": "pom.xml",
+      "type": "file",
+      "size": 2622,
+      "lines": 96
+    },
+    {
+      "name": "README.md",
+      "type": "file",
+      "size": 40,
+      "lines": 3
+    },
+    {
+      "name": "src",
+      "type": "dir"
+    },
+    {
+      "name": "target",
+      "type": "dir"
+    },
+    {
+      "name": "TECHNICAL_DOCUMENTATION.md",
+      "type": "file",
+      "size": 50923,
+      "lines": 1075
+    }
+  ],
+  "rootFileSnippets": {
+    "best-practices.md": [
+      "# Best Practices Guide",
+      "",
+      "This document outlines the coding standards and best practices for the Online Book Store project based on the established codebase and industry standards.",
+      "",
+      "## Table of Contents",
+      "",
+      "1. [Project Structure](#project-structure)",
+      "2. [REST API Guidelines](#rest-api-guidelines)",
+      "3. [Spring Framework Best Practices](#spring-framework-best-practices)",
+      "4. [JPA and Database Guidelines](#jpa-and-database-guidelines)"
+    ],
+    "BUG_FIXES_SUMMARY.md": [
+      "# 🐛 Online Book Store - Bug Fixes & Improvements Summary",
+      "",
+      "## Overview",
+      "This document outlines all the critical bugs identified and fixed in the Online Book Store project, along with architectural improvements and missing features that were implemented.",
+      "",
+      "---",
+      "",
+      "## 🔴 **CRITICAL BUGS FIXED**",
+      "",
+      "### 1. **Missing Default Constructor in Book Entity**"
+    ],
+    "FINAL_BUG_FIXES_REPORT.md": [
+      "# 🚀 Online Book Store - Complete Bug Fixes & Architecture Overhaul",
+      "",
+      "## 📋 Executive Summary",
+      "",
+      "I've conducted a comprehensive analysis of your Online Book Store project and implemented **25+ critical fixes** and **30+ new features** to transform it from a broken prototype into a **production-ready e-commerce application**.",
+      "",
+      "---",
+      "",
+      "## 🔴 **CRITICAL BUGS FIXED**",
+      ""
+    ],
+    "HELP.md": [
+      "# Getting Started",
+      "",
+      "### Reference Documentation",
+      "For further reference, please consider the following sections:",
+      "",
+      "* [Official Apache Maven documentation](https://maven.apache.org/guides/index.html)",
+      "* [Spring Boot Maven Plugin Reference Guide](https://docs.spring.io/spring-boot/3.4.4/maven-plugin)",
+      "* [Create an OCI image](https://docs.spring.io/spring-boot/3.4.4/maven-plugin/build-image.html)",
+      "",
+      "### Maven Parent overrides"
+    ],
+    "interview-questions.md": [
+      "# Java Full Stack Developer Interview Questions",
+      "",
+      "This document contains comprehensive interview questions covering all major topics for Java Full Stack Developer positions.",
+      "## Table of Contents",
+      "",
+      "1. [General Experience Questions](#general-experience-questions)",
+      "2. [Core Java](#core-java)",
+      "3. [Java 8+ Features & Stream API](#java-8-features--stream-api)",
+      "4. [Coding Questions](#coding-questions)",
+      "5. [Output Prediction Questions](#output-prediction-questions)"
+    ],
+    "mvnw": [
+      "#!/bin/sh",
+      "# ----------------------------------------------------------------------------",
+      "# Licensed to the Apache Software Foundation (ASF) under one",
+      "# or more contributor license agreements.  See the NOTICE file",
+      "# distributed with this work for additional information",
+      "# regarding copyright ownership.  The ASF licenses this file",
+      "# to you under the Apache License, Version 2.0 (the",
+      "# \"License\"); you may not use this file except in compliance",
+      "# with the License.  You may obtain a copy of the License at",
+      "#"
+    ],
+    "mvnw.cmd": [
+      "<# : batch portion",
+      "@REM ----------------------------------------------------------------------------",
+      "@REM Licensed to the Apache Software Foundation (ASF) under one",
+      "@REM or more contributor license agreements.  See the NOTICE file",
+      "@REM distributed with this work for additional information",
+      "@REM regarding copyright ownership.  The ASF licenses this file",
+      "@REM to you under the Apache License, Version 2.0 (the",
+      "@REM \"License\"); you may not use this file except in compliance",
+      "@REM with the License.  You may obtain a copy of the License at",
+      "@REM"
+    ],
+    "overview.json": [
+      "{",
+      "\"rootFolder\": \"c:\\\\Users\\\\rahul_shirsat\\\\Projects\\\\sasva\\\\online-book-store\",",
+      "\"analyzedAt\": \"2025-11-24T17:27:10.102Z\",",
+      "\"rootStructure\": [",
+      "{",
+      "\"name\": \".gitattributes\",",
+      "\"type\": \"file\",",
+      "\"size\": 40,",
+      "\"lines\": 3",
+      "},"
+    ],
+    "pom.xml": [
+      "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+      "<project xmlns=\"http://maven.apache.org/POM/4.0.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"",
+      "xsi:schemaLocation=\"http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd\">",
+      "<modelVersion>4.0.0</modelVersion>",
+      "<parent>",
+      "<groupId>org.springframework.boot</groupId>",
+      "<artifactId>spring-boot-starter-parent</artifactId>",
+      "<version>3.4.4</version>",
+      "</parent>",
+      "<groupId>com.book</groupId>"
+    ],
+    "README.md": [
+      "# online-book-store",
+      "online-book-store",
+      ""
+    ],
+    "TECHNICAL_DOCUMENTATION.md": [
+      "# 📚 Online Book Store - Technical Documentation",
+      "",
+      "## 📋 Table of Contents",
+      "",
+      "1. [System Overview](#system-overview)",
+      "2. [Architecture Analysis](#architecture-analysis)",
+      "3. [Component Analysis](#component-analysis)",
+      "4. [Design Diagrams](#design-diagrams)",
+      "5. [Data Flow Analysis](#data-flow-analysis)",
+      "6. [API Documentation](#api-documentation)"
+    ]
+  },
+  "importantFolders": [
+    {
+      "path": ".mvn\\wrapper",
+      "category": "frontend",
+      "fileCount": 1
+    },
+    {
+      "path": "src\\main\\java\\com\\book\\store\\config",
+      "category": "config",
+      "fileCount": 2,
+      "primaryLanguage": "Java"
+    },
+    {
+      "path": "src\\main\\java\\com\\book\\store\\mapper",
+      "category": "frontend",
+      "fileCount": 2,
+      "primaryLanguage": "Java"
+    },
+    {
+      "path": "src\\main\\java\\com\\book\\store\\service",
+      "category": "backend",
+      "fileCount": 3,
+      "primaryLanguage": "Java"
+    },
+    {
+      "path": "src\\test",
+      "category": "tests",
+      "fileCount": 5,
+      "primaryLanguage": "Java"
+    },
+    {
+      "path": "src\\test\\java\\com\\book\\store\\service",
+      "category": "backend",
+      "fileCount": 2,
+      "primaryLanguage": "Java"
+    }
+  ],
+  "readmeParagraphs": {
+    "root": "# online-book-store\r\nonline-book-store"
+  },
+  "totals": {
+    "numFiles": 40,
+    "numDirs": 28,
+    "totalSizeBytes": 275384,
+    "totalLinesOfCode": 3587
+  },
+  "fileCategories": {
+    "other": 4,
+    "config": 5,
+    "documentation": 7,
+    "source": 24
+  },
+  "linesOfCodePerLanguage": {
+    "Java": 3587
+  },
+  "filesPerLanguage": {
+    "Java": 24
+  },
+  "projectTypes": [
+    "Java (Maven)"
+  ],
+  "frameworks": [],
+  "entryPoints": [],
+  "ciCdTools": [],
+  "packageManagers": [],
+  "topLevelDirectories": [
+    {
+      "name": "src",
+      "numFiles": 26,
+      "totalLoc": 3587,
+      "dominantLanguage": "Java"
+    }
+  ],
+  "detailedDirectories": [
+    {
+      "path": "src",
+      "name": "src",
+      "level": 1,
+      "numFiles": 26,
+      "totalLoc": 3587,
+      "dominantLanguage": "Java",
+      "category": "General",
+      "description": "General module with 26 files (Java)",
+      "subdirectories": [
+        {
+          "path": "src\\main",
+          "name": "main",
+          "level": 2,
+          "numFiles": 21,
+          "totalLoc": 2382,
+          "dominantLanguage": "Java",
+          "category": "General",
+          "description": "General module with 21 files (Java)",
+          "subdirectories": [
+            {
+              "path": "src\\main\\java",
+              "name": "java",
+              "level": 3,
+              "numFiles": 20,
+              "totalLoc": 2382,
+              "dominantLanguage": "Java",
+              "category": "General",
+              "description": "General module with 20 files (Java)",
+              "subdirectories": []
+            },
+            {
+              "path": "src\\main\\resources",
+              "name": "resources",
+              "level": 3,
+              "numFiles": 1,
+              "totalLoc": 0,
+              "category": "General",
+              "description": "General module with 1 files",
+              "subdirectories": []
+            }
+          ]
+        },
+        {
+          "path": "src\\test",
+          "name": "test",
+          "level": 2,
+          "numFiles": 5,
+          "totalLoc": 1205,
+          "dominantLanguage": "Java",
+          "category": "Testing",
+          "description": "Testing module with 5 files (Java)",
+          "subdirectories": [
+            {
+              "path": "src\\test\\java",
+              "name": "java",
+              "level": 3,
+              "numFiles": 4,
+              "totalLoc": 1205,
+              "dominantLanguage": "Java",
+              "category": "General",
+              "description": "General module with 4 files (Java)",
+              "subdirectories": []
+            },
+            {
+              "path": "src\\test\\resources",
+              "name": "resources",
+              "level": 3,
+              "numFiles": 1,
+              "totalLoc": 0,
+              "category": "General",
+              "description": "General module with 1 files",
+              "subdirectories": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "architecturalInsights": {
+    "coreApplications": [],
+    "entryPointDetails": [],
+    "serviceArchitecture": {
+      "microservices": [],
+      "monoliths": [],
+      "libraries": []
+    },
+    "layeredArchitecture": {
+      "presentation": [],
+      "business": [],
+      "data": [],
+      "infrastructure": []
+    }
+  },
+  "largeFiles": [],
+  "dependencies": {
+    "production": [],
+    "development": [],
+    "total": 0
+  },
+  "complexity": {
+    "averageFileSize": 89.675,
+    "maxFileSize": 0,
+    "nestedDepth": 0,
+    "estimatedComplexity": "low"
+  },
+  "gitRepo": {
+    "firstCommitDate": "2025-04-11",
+    "totalCommits": 3,
+    "numContributors": 0,
+    "currentBranch": "feature_main_FU1S",
+    "remoteUrls": [
+      "https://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@github.com/rahulshirsat30/online-book-store.git"
+    ]
+  }
+}
